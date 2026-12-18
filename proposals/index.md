@@ -14,3 +14,4 @@ response data belong in [`schemes/`](../schemes/index.md) instead.)
 | Proposal | Fields | Likely home | Author |
 | :--- | :--- | :--- | :--- |
 | [Undo and cost](./annotations/undo-cost/index.md) | `undo`, `cost` | [`action-metadata`](../specification/draft/action-metadata.mdx) | [@murthy-g](https://github.com/murthy-g) |
+| [Undo refinements](./annotations/undo-refinements/index.md) | `undo.fidelity`, `undo.mode`, `undo.confirm`, per-call `undo` state | [`action-metadata`](../specification/draft/action-metadata.mdx), with Undo and cost | [@chinthave657](https://github.com/chinthave657) |
